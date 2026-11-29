@@ -1,0 +1,38 @@
+{
+  "seed": 42,
+  "max_pairs_per_lemma": 20,
+  "lemma_source": "data_new\\VUA\\raw\\VUAMC.xml",
+  "xml_alignment_methods_by_source_token_id": {
+    "exact_sentence_alignment": 23015,
+    "matched_token_alignment": 20
+  },
+  "splits": {
+    "train": {
+      "rows": 15404,
+      "unique_lemmas": 2179,
+      "literal": 11075,
+      "metaphor": 4329
+    },
+    "dev": {
+      "rows": 1713,
+      "unique_lemmas": 639,
+      "literal": 1261,
+      "metaphor": 452
+    },
+    "test": {
+      "rows": 5873,
+      "unique_lemmas": 1154,
+      "literal": 4112,
+      "metaphor": 1761
+    }
+  },
+  "train_pairing": {
+    "training_lemmas": 2179,
+    "lemmas_with_both_labels": 629,
+    "training_rows_with_pairable_lemma": 11734,
+    "pairable_row_fraction": 0.7618,
+    "pairs": 2100,
+    "pairs_with_same_surface_form": 818,
+    "training_rows_in_saved_pairs": 4200
+  }
+}

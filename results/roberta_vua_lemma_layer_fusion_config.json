@@ -1,0 +1,26 @@
+{
+  "experiment": "vua_layer_fusion",
+  "model": "roberta-base",
+  "seed": 42,
+  "max_length": 256,
+  "batch_size": 16,
+  "epochs_max": 4,
+  "patience": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "pooling": "target_subword_mean_then_learned_layer_fusion",
+  "fusion_layers": [
+    -4,
+    -3,
+    -2,
+    -1
+  ],
+  "train_file": "data/metaphor_cleaned/VUA-Lemma/train.csv",
+  "dev_file": "data/metaphor_cleaned/VUA-Lemma/dev.csv",
+  "train_sha256": "a218eb0f5ee031337aa9cb0c80f163065a1c4dbe496fc82d7ef47c5744ccb86b",
+  "dev_sha256": "c4b3b32314aa171428d34681afa45e3f83eaf73bb90ca4d58c0a5d9081ff899c",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "5.19.0",
+  "note": "Cleaned VUA-Lemma split; training and development only."
+}

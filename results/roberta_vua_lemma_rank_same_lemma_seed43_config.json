@@ -1,0 +1,25 @@
+{
+  "model": "roberta-base",
+  "pooling": "last_layer_target_subword_mean",
+  "mode": "same_lemma",
+  "seed": 43,
+  "rank_weight": 0.1,
+  "pairs_per_epoch": 2100,
+  "same_lemma_pairs": 2100,
+  "train_rows": 15404,
+  "dev_rows": 1713,
+  "batch_size": 16,
+  "max_length": 256,
+  "max_epochs": 4,
+  "patience": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "input_sha256": {
+    "train.csv": "a218eb0f5ee031337aa9cb0c80f163065a1c4dbe496fc82d7ef47c5744ccb86b",
+    "dev.csv": "c4b3b32314aa171428d34681afa45e3f83eaf73bb90ca4d58c0a5d9081ff899c",
+    "train_pairs.csv": "b294f35c0755bfde73adc7a54f901e71d218fbdfcb3deadadfb200157145d08f"
+  },
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "5.19.0"
+}

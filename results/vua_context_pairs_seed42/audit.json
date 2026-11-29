@@ -1,0 +1,11 @@
+{
+  "model": "roberta-base",
+  "endpoint_seed": 42,
+  "random_pair_seed": 43,
+  "word_form_groups": 358,
+  "pairs_per_mode": 1973,
+  "training_rows_used_in_pairs": 3946,
+  "identical_pairs_in_both_modes": 378,
+  "matched_mean_similarity": 0.8654435283329301,
+  "random_mean_similarity": 0.8420438837171266
+}
